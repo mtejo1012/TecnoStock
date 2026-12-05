@@ -1,0 +1,77 @@
+Verificación de la revisión de código
+PHP 8.4.24 (cli) (built: Jul 31 2026 05:11:11) (NTS)
+No syntax errors detected in ./tests/unit.php
+No syntax errors detected in ./tests/integration.php
+No syntax errors detected in ./views/categories.php
+No syntax errors detected in ./views/category.php
+No syntax errors detected in ./views/product.php
+No syntax errors detected in ./views/movement.php
+No syntax errors detected in ./views/history.php
+No syntax errors detected in ./views/products.php
+No syntax errors detected in ./views/login.php
+No syntax errors detected in ./index.php
+No syntax errors detected in ./app/web.php
+No syntax errors detected in ./app/inventory.php
+No syntax errors detected in ./app/db.php
+JavaScript: sintaxis correcta
+OK | Entero cero válido
+OK | Stock negativo rechazado
+OK | Cantidad cero rechazada
+OK | Cantidad decimal rechazada
+OK | Desbordamiento entero rechazado
+OK | Precio decimal válido
+OK | Precio negativo rechazado
+OK | Precio con tres decimales rechazado
+OK | Precio fuera del rango rechazado
+OK | Nombre vacío rechazado
+OK | Caracteres UTF-8 aceptados
+OK | Texto excesivo rechazado
+OK | Stock bajo 4 < 5
+OK | Stock igual al mínimo no alerta
+OK | Inactivo no alerta
+OK | Escape de HTML
+OK | Hash de acceso inicial verificable
+Total: 17 aprobadas, 0 fallidas
+Controladores PDO:
+Array
+(
+)
+MySQL y flujo real en navegador: pendientes de verificar en XAMPP.
+
+Revisión de formato posterior (3 de diciembre de 2026)
+Tokens idénticos (excepto espacios): unit.php
+Tokens idénticos (excepto espacios): integration.php
+CSS: estructura y valores idénticos (comparación de AST con PostCSS).
+No syntax errors detected in ./tests/unit.php
+No syntax errors detected in ./tests/integration.php
+No syntax errors detected in ./views/categories.php
+No syntax errors detected in ./views/category.php
+No syntax errors detected in ./views/product.php
+No syntax errors detected in ./views/movement.php
+No syntax errors detected in ./views/history.php
+No syntax errors detected in ./views/products.php
+No syntax errors detected in ./views/login.php
+No syntax errors detected in ./index.php
+No syntax errors detected in ./app/web.php
+No syntax errors detected in ./app/inventory.php
+No syntax errors detected in ./app/db.php
+JavaScript: sintaxis correcta
+OK | Entero cero válido
+OK | Stock negativo rechazado
+OK | Cantidad cero rechazada
+OK | Cantidad decimal rechazada
+OK | Desbordamiento entero rechazado
+OK | Precio decimal válido
+OK | Precio negativo rechazado
+OK | Precio con tres decimales rechazado
+OK | Precio fuera del rango rechazado
+OK | Nombre vacío rechazado
+OK | Caracteres UTF-8 aceptados
+OK | Texto excesivo rechazado
+OK | Stock bajo 4 < 5
+OK | Stock igual al mínimo no alerta
+OK | Inactivo no alerta
+OK | Escape de HTML
+OK | Hash de acceso inicial verificable
+Total: 17 aprobadas, 0 fallidas
+Pruebas de integración y recorrido en XAMPP: pendientes para esta revisión.

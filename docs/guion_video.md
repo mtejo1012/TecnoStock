@@ -1,0 +1,17 @@
+# Guion para video individual (objetivo 4:50)
+
+Antes de grabar: abrir el sistema en el navegador, XAMPP iniciado, VS Code con los archivos relevantes y phpMyAdmin con las tablas. Realizar el recorrido M01–M06 antes para verificar funcionamiento. Preparar un código de producto nuevo. Ajustar el ritmo; no superar 5:00. No mostrar credenciales personales.
+
+| Tiempo | Mostrar | Explicación sugerida |
+|---|---|---|
+| 0:00–0:25 | Login y catálogo | «TecnoStock usaba una planilla que generaba códigos duplicados y diferencias de stock. Esta solución centraliza el catálogo y controla las entradas y salidas. Utilicé PHP, PDO, MySQL, Bootstrap y JavaScript, sin frameworks complejos.» |
+| 0:25–0:55 | Iniciar sesión y resumen | «El encargado ingresa con un usuario registrado. La aplicación muestra productos activos, unidades disponibles y alertas de stock bajo. Los módulos están separados por una navegación simple.» |
+| 0:55–1:40 | Crear DEMO-VIDEO, stock 10 mínimo 5; buscar código, nombre y categoría; editar precio, descripción, categoría y stock a 12 | «El formulario valida campos obligatorios y números no negativos. El código es único. Puedo consultar y buscar el producto por tres criterios. Al modificar el stock desde la edición, el sistema genera un ajuste para conservar el historial.» |
+| 1:40–2:30 | Registrar entrada 3 y salida 11; mostrar stock 4, mínimo 5; intentar salida 5 | «Después de una entrada el stock sube a 15 y tras la salida queda en 4. Como está por debajo de 5, aparece la alerta. Una salida de 5 no es válida porque dejaría el stock negativo. El historial registra fecha, tipo, cantidad, producto y usuario.» |
+| 2:30–2:55 | Desactivar y ver historial; categorías brevemente | «La desactivación no borra el producto. Se puede filtrar por estado y consultar sus movimientos. También se pueden administrar las categorías.» |
+| 2:55–3:25 | views/product.php, Bootstrap, assets/app.js | «En HTML utilizo formularios y tablas responsivas de Bootstrap. JavaScript valida campos y estima el nuevo stock. La interfaz muestra mensajes, pero no confía solo en el navegador: PHP valida de nuevo.» |
+| 3:25–4:10 | app/db.php, inventory.php: query(), saveProduct(), registerMovement(), applyMovement(), beginTransaction(), commit() y rollBack() | «PDO conecta con MySQL y las consultas preparadas separan datos de instrucciones SQL. El movimiento se ejecuta dentro de una transacción que bloquea el producto, valida el resultado, inserta el movimiento y actualiza stock. Si hay un error se revierte todo. La contraseña se verifica con hash y los formularios usan token CSRF.» |
+| 4:10–4:40 | phpMyAdmin, SQL y resultado de pruebas reales | «La base contiene usuario, categoría, producto y movimiento. Se relacionan mediante claves foráneas. El código es UNIQUE y las restricciones impiden valores inválidos. Las pruebas comprueban el flujo normal, duplicados, salidas inválidas y límites.» Mostrar los resultados reales, sin afirmar pruebas que no hayan pasado. |
+| 4:40–4:50 | Catálogo o repositorio | «Con esto se mantiene el catálogo actualizado y se conserva la trazabilidad del inventario. El repositorio incluye código, SQL e instrucciones de ejecución.» |
+
+Entregar el video mediante enlace accesible al docente junto al enlace GitHub. Probar acceso y duración. El guion es una ayuda; la exposición debe ser individual y demostrar el sistema real, no leer únicamente el texto.

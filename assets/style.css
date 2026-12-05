@@ -1,0 +1,267 @@
+:root {
+    --ink: #172b3c;
+    --muted: #536577;
+    --brand: #126d78;
+    --line: #dce5ea;
+    --paper: #f4f7f8;
+}
+
+body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: system-ui,-apple-system,Segoe UI,sans-serif;
+    min-height: 100vh;
+}
+
+.shell {
+    max-width: 1240px;
+}
+
+.topbar {
+    background: #173b4b;
+    color: white;
+    padding: 17px 0;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: white;
+    font-weight: 750;
+    font-size: 22px;
+    letter-spacing: -.4px;
+}
+
+.brand:hover {
+    color: white;
+}
+
+.brand small {
+    display: block;
+    color: #d0e4e7;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+}
+
+.brand-mark {
+    display: grid;
+    place-items: center;
+    background: #fff;
+    color: #126d78;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    font-size: 17px;
+    letter-spacing: -1px;
+}
+
+.user-name {
+    font-size: .9rem;
+}
+
+.navstrip {
+    background: white;
+    border-bottom: 1px solid var(--line);
+    padding: 8px 0;
+}
+
+.navlink {
+    color: var(--muted);
+    text-decoration: none;
+    font-weight: 650;
+    padding: 11px 15px;
+    border-radius: 7px;
+}
+
+.navlink:hover,.navlink.selected {
+    background: #e6f2f2;
+    color: #105d65;
+}
+
+.heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 6px 0 22px;
+}
+
+.heading p:not(.eyebrow) {
+    margin-bottom: 0;
+    color: var(--muted);
+}
+
+.eyebrow {
+    font-size: .72rem;
+    color: #126d78;
+    letter-spacing: 1.6px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+h1 {
+    font-size: clamp(1.75rem,4vw,2.2rem);
+    font-weight: 750;
+    letter-spacing: -.7px;
+    margin-bottom: 6px;
+}
+
+.panel,.metric {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    padding: 22px;
+    box-shadow: 0 2px 6px #213b4c08;
+}
+
+.metric {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.metric span {
+    color: var(--muted);
+    font-weight: 600;
+    font-size: .88rem;
+}
+
+.metric strong {
+    font-size: 2.1rem;
+    line-height: 1.2;
+    letter-spacing: -.7px;
+}
+
+.warning-text {
+    color: #9a5208;
+}
+
+.btn-primary {
+    --bs-btn-bg: #126d78;
+    --bs-btn-border-color: #126d78;
+    --bs-btn-hover-bg: #0b535c;
+    --bs-btn-hover-border-color: #0b535c;
+    --bs-btn-active-bg: #0b535c;
+    --bs-btn-active-border-color: #0b535c;
+    --bs-btn-disabled-bg: #126d78;
+    --bs-btn-disabled-border-color: #126d78;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: #126d78;
+    --bs-btn-border-color: #126d78;
+    --bs-btn-hover-bg: #126d78;
+    --bs-btn-hover-border-color: #126d78;
+}
+
+.form-label {
+    font-weight: 650;
+    font-size: .9rem;
+}
+
+.table th {
+    color: var(--muted);
+    font-size: .8rem;
+    white-space: nowrap;
+    background: #f5f8f9;
+}
+
+.table td {
+    font-size: .9rem;
+    vertical-align: middle;
+    overflow-wrap: anywhere;
+}
+
+.table>:not(caption)>*>* {
+    padding: 12px 10px;
+}
+
+.table {
+    margin: 0;
+}
+
+.code {
+    white-space: nowrap;
+    font-weight: 600;
+}
+
+.desc {
+    display: block;
+    color: var(--muted);
+    max-width: 230px;
+}
+
+.status-ok {
+    background: #e2f4e8;
+    color: #195c36;
+}
+
+.status-low {
+    background: #fff0d6;
+    color: #824500;
+}
+
+.empty {
+    text-align: center;
+    color: var(--muted);
+    padding: 28px!important;
+}
+
+.footer {
+    color: var(--muted);
+    font-size: .8rem;
+    padding: 15px 12px 25px;
+}
+
+.login-panel {
+    max-width: 440px;
+    margin: 40px auto;
+    padding: 30px;
+}
+
+.field-error {
+    color: #a32b30;
+    font-size: .85rem;
+    margin: 4px 0 8px;
+}
+
+.form-control:focus,.form-select:focus {
+    border-color: #126d78;
+    box-shadow: 0 0 0 .2rem #126d782b;
+}
+
+@media(max-width:575px) {
+    .panel {
+        padding: 14px;
+    }
+
+    .navlink {
+        padding: 8px 10px;
+        font-size: .85rem;
+    }
+
+    .user-name {
+        display: none;
+    }
+
+    .heading>.btn {
+        width: 100%;
+    }
+
+    .login-panel {
+        margin-top: 15px;
+    }
+
+    .metric {
+        padding: 16px;
+    }
+
+    .metric strong {
+        font-size: 1.7rem;
+    }
+
+}
