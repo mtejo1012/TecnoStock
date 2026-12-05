@@ -1,0 +1,8 @@
+Options -Indexes
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^(app|sql|docs|tests|views|\.git)(/|$) - [F,L,NC]
+</IfModule>
+<FilesMatch "^\.">
+Require all denied
+</FilesMatch>
